@@ -13,6 +13,7 @@ pip install -r requirements.txt
 
 ## 使用
 
+<img width="893" height="717" alt="image" src="https://github.com/user-attachments/assets/a47ab912-ae49-4310-95b9-367bbdb827da" />
 
 
 ## 写在最后
